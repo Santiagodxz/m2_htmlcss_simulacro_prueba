@@ -1,0 +1,75 @@
+.nav-bar{
+  margin: 30px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  .nav-bar_logo h1{
+    font-size: 50px;
+    color: var(--prymary-color);
+    cursor: pointer;
+  
+  }
+
+  .nav-bar_menu ul{
+    display: flex;
+    gap: 40px;
+    
+    a{
+      color: var(--second-color);
+    }
+    a:hover{
+      color: var(--third-color);
+    }
+  }
+
+  .nav-bar_login{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    cursor: pointer;
+
+    .login{
+      color: var(--second-color);
+    }
+
+    .signup{
+      background-color: var(--prymary-color);
+      border: none;
+      border-radius: 10px;
+      color: white;
+      cursor: pointer;
+      font-size: 1rem;
+      height: 40px;
+      width: 80px;
+    }
+
+    .signup:hover{
+      box-shadow: 1px 1px 5px gray;
+    }
+  }
+}
+
+@media screen and (max-width: 320px) {
+  .nav-bar {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px; /* Espacio entre logo, menú y login */
+
+    .nav-bar_login{
+      display: none;
+    }
+
+    .nav-bar_logo h1 {
+      font-size: 42px; /* Reducimos el logo para que quepa bien */
+      text-align: center;
+    }
+
+    .nav-bar_menu {
+    display: none;
+    }
+  }
+
+
+
+}
